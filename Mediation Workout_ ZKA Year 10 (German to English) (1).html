@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Mediation Workout: ZKA Year 10 (German to English)</title>
+<meta name="claude:search" content="A spoken mediation game for Year 10 pupils preparing for a German-to-English exam. A German term appears on a colour-coded card and the explainer must make it clear to an English-speaking reader without using banned words. Includes a spoken pick-what-matters set, a timer, reader cards, register twists, a BUZZ signal, with no scoring, a gloss-or-explain note for each term, a strategies tab and a teacher run sheet. Tablet pairs mode and teacher-run team mode. Bold dark purple look with hard shadows.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+:root{--bg:#170b33;--panel:#241349;--line:#4a2f86;--paper:#fff6e0;--ink:#14091f;--dim:#b9a8e0;--neon:#ffe14a;--pink:#ff5fb0;--cyan:#38f0e0;--hot:#ff4b2b;--cond:Anton,Impact,"Arial Narrow Bold","Haettenschweiler",sans-serif;--mono:"Space Mono",ui-monospace,Menlo,Consolas,monospace;--hand:Caveat,"Bradley Hand","Segoe Script",cursive}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+header,main{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{max-width:920px;margin:0 auto;padding:24px 18px 0}
+h1{font:400 clamp(44px,10vw,84px)/.95 var(--cond);margin:0;letter-spacing:.01em;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--pink);text-shadow:3px 3px 0 var(--cyan)}
+.sub{font:12px/1.5 var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;margin:8px 0 16px}
+nav{display:flex;gap:0;border:3px solid var(--paper);width:fit-content;max-width:100%;overflow-x:auto}
+nav button{background:none;border:0;border-right:3px solid var(--paper);color:var(--paper);font:700 13px var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:11px 16px;cursor:pointer;white-space:nowrap}
+nav button:last-child{border-right:0}
+nav button[aria-selected=true]{background:var(--neon);color:var(--ink)}
+main{max-width:920px;margin:0 auto;padding:22px 18px 60px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:14px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+@media (max-width:640px){.s2,.s3,.s4{grid-column:span 6}.s2.keep{grid-column:span 3}}
+.blk,.panel{background:var(--panel);border:2px solid var(--line);box-shadow:5px 5px 0 #0d0620;padding:16px;min-width:0}
+.panel{margin-bottom:16px}
+.lab{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
+h2{font:400 28px/1.1 var(--cond);text-transform:uppercase;letter-spacing:.02em;margin:0 0 10px}
+h3{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--neon);margin:18px 0 6px}
+button.b{background:var(--neon);color:var(--ink);border:3px solid var(--paper);box-shadow:4px 4px 0 var(--paper);padding:13px 22px;font:400 22px var(--cond);text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+button.b:active,button.buzz:active{transform:translate(4px,4px);box-shadow:none}
+button.g{background:var(--panel);color:var(--paper);border:3px solid var(--paper);box-shadow:3px 3px 0 var(--paper);padding:10px 16px;font:700 13px var(--mono);text-transform:uppercase;letter-spacing:.05em;cursor:pointer;margin:0 6px 8px 0}
+button.g:active{transform:translate(3px,3px);box-shadow:none}
+button.g[aria-pressed=true]{background:var(--neon);color:var(--ink)}
+button.buzz{background:var(--hot);color:#fff;border:3px solid var(--paper);box-shadow:4px 4px 0 var(--paper);padding:13px 22px;font:400 24px var(--cond);letter-spacing:.06em;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.center{justify-content:center}
+.spec{background:var(--card,var(--paper));color:var(--ink);border:3px solid var(--paper);box-shadow:8px 8px 0 var(--sh,var(--neon));padding:0;margin-bottom:22px}
+.spec.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.folio{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid var(--ink);padding:8px 14px;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.sticker{background:var(--ink);color:var(--neon);padding:2px 10px;transform:rotate(-2deg)}
+.word{font:400 clamp(46px,12vw,104px)/1 var(--cond);text-align:center;margin:22px 10px 8px;overflow-wrap:anywhere}
+.word.in span{display:inline-block;animation:slam .38s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes slam{0%{transform:translateY(-60px) scale(1.5) rotate(-6deg);opacity:0}60%{opacity:1}100%{transform:none;opacity:1}}
+.ban{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 14px 14px}
+.ban span{border:2px solid var(--ink);padding:1px 10px;font:700 13px var(--mono);text-transform:uppercase;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--hot)}
+.timer{font:400 58px/1 var(--cond);text-align:center;font-variant-numeric:tabular-nums}
+.timer.low{color:var(--hot)}
+.rules{font:12px/1.5 var(--mono);text-align:center;margin:8px 14px 16px;text-transform:uppercase;letter-spacing:.04em}
+.spec .row{padding:0 14px 16px}
+.spec button.g{background:var(--paper);color:var(--ink);border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.spec button.b{border-color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.spec button.buzz{border-color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.spec details{margin:0 14px 14px;font-size:15px}
+.spec summary{cursor:pointer;font:700 12px var(--mono);text-transform:uppercase}
+.micro{border-top:2px solid var(--ink);padding:6px 14px;font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cover{min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px}
+.cover p{font:700 13px var(--mono);text-transform:uppercase;margin:0}
+.sc{text-align:center}
+.sc b{display:block;font:400 54px/1 var(--cond);color:var(--neon)}
+.sc.on{border-color:var(--neon);box-shadow:5px 5px 0 var(--neon)}
+.gist{font:italic 24px/1.3 Georgia,serif;margin:0}
+.note{display:flex;gap:12px;align-items:center;padding:6px 10px;margin:6px 0;border-left:3px dashed var(--dim);font:700 28px/1.15 var(--hand);cursor:pointer;transition:background .15s}
+.note:nth-child(even){transform:rotate(.6deg)}.note:nth-child(odd){transform:rotate(-.5deg)}
+.note input{width:22px;height:22px;accent-color:var(--neon);flex:none}
+.note:has(input:checked){background:rgba(255,225,74,.2);border-left-color:var(--neon)}
+.tot{font:400 70px/1 var(--cond);color:var(--neon);text-align:center}
+.hand{font:700 30px var(--hand)}
+.how{font:italic 21px/1.35 Georgia,serif;margin:0}
+details{border:2px solid var(--line);padding:8px 12px;margin-top:12px}
+summary{cursor:pointer}
+ul,ol{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 12px 8px 0;vertical-align:top;border-bottom:2px solid var(--line)}
+th{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--neon);white-space:nowrap}
+.hide{display:none}
+.tag{color:var(--neon);font-weight:700}
+.persona{margin:0 14px 12px;border:3px dashed var(--ink);padding:8px 12px;font:15px/1.35 system-ui,sans-serif;background:rgba(255,255,255,.5);text-align:left}
+.persona b{display:block;font:700 11px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.twist{margin:0 14px 12px;transform:rotate(-1.5deg);background:var(--hot);color:#fff;border:3px solid var(--ink);padding:6px 14px;font:400 22px var(--cond);text-transform:uppercase;box-shadow:4px 4px 0 var(--ink);text-align:center}
+.banner{background:var(--pink);color:var(--ink);border:3px solid var(--paper);box-shadow:5px 5px 0 var(--cyan);padding:10px 14px;margin-bottom:18px;font:400 26px var(--cond);text-transform:uppercase;text-align:center;animation:slam .4s both}
+.perks{font:700 11px var(--mono);letter-spacing:.06em;color:var(--dim);margin-top:6px;text-transform:uppercase}
+.pk{color:var(--cyan)}
+.spec button.g.pu{background:var(--ink);color:var(--neon);border-color:var(--ink);box-shadow:3px 3px 0 var(--hot)}
+body.playing h1{font-size:34px}
+body.playing .sub{display:none}
+body.playing header{padding-top:14px}
+body.playing main{padding-top:12px}
+body.playing .blk.sc{padding:8px}
+body.playing .sc b{font-size:38px}
+body.playing .bento{margin-bottom:10px;gap:10px}
+body.playing .word{font-size:clamp(40px,9vw,80px);margin:12px 10px 4px}
+body.playing .persona{padding:5px 10px;font-size:13px;margin-bottom:8px}
+body.playing .twist{font-size:18px;padding:4px 12px;margin-bottom:8px}
+body.playing .timer{font-size:44px}
+body.playing .rules{margin:4px 14px 8px}
+body.playing .ban{margin-bottom:8px}
+body.playing .spec{margin-bottom:12px}
+body.playing h1{display:none}
+body.playing .blk.sc{display:flex;gap:14px;align-items:baseline;justify-content:center;flex-wrap:wrap}
+body.playing .sc .lab,body.playing .sc .perks{margin:0}
+body.playing .sc b{font-size:30px}
+body.playing .spec .row{padding-bottom:6px}
+body.playing .spec details{margin-bottom:8px}
+.srcde{margin:14px 16px 8px;font:19px/1.55 Georgia,serif;text-align:left}
+.ask{margin:0 16px 12px;border:3px solid var(--ink);padding:8px 12px;font:700 15px/1.35 system-ui,sans-serif;background:rgba(255,255,255,.55)}
+</style>
+<header>
+<h1>Un<em>translat</em>able</h1>
+<p class="sub">Make a German term clear to an English-speaking reader · Year 10 mediation · ZKA</p>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="play">Play</button>
+<button role="tab" aria-selected="false" data-t="strat">Strategies</button>
+<button role="tab" aria-selected="false" data-t="run">Teacher run sheet</button>
+</nav>
+</header>
+<main>
+
+<section id="play"><div id="stage"></div></section>
+
+<section id="strat" class="hide">
+<div class="panel">
+<h2>What mediation asks of you</h2>
+<ul>
+<li><b>Pass on the meaning, not the words.</b> No word-for-word translation.</li>
+<li><b>Give your reader only what they need.</b> The German text often says more than they want.</li>
+<li><b>Add no opinion</b> unless you are asked for one.</li>
+<li><b>Fit your reader.</b> Choose the right level of formality, length and detail for who is reading.</li>
+</ul>
+<h3>The route through a task</h3>
+<p><b>Recognise</b> an English equivalent, <b>interpret</b> what the text means here, <b>select</b> what this reader needs, <b>reformulate</b> it naturally, then <b>adapt</b> it to the reader. The game drills the last four, and the cards for the first.</p>
+<h3>Gloss or explain?</h3>
+<table>
+<tr><th>1 Equivalent?</th><td>If English has an ordinary word, just use it: <em>Jugendherberge</em> is a youth hostel, <em>Taschengeld</em> is pocket money, <em>Kleingarten</em> is an allotment.</td></tr>
+<tr><th>2 Close, not exact?</th><td>Use the nearest word and add a clause: work experience, which means a week or two in a company.</td></tr>
+<tr><th>3 Nothing close?</th><td>Explain it with a category and a function: a kind of…, a place where…, a person who…, something you do when…. You may keep the German word once, then explain it.</td></tr>
+</table>
+<h3>Four paraphrasing moves</h3>
+<table>
+<tr><th>1 Category</th><td>What kind of thing is it? A feeling, an object, a tradition, a type of person, a situation.</td></tr>
+<tr><th>2 Function</th><td>When does it happen, or what is it for? Who uses it, and why?</td></tr>
+<tr><th>3 Example</th><td>A tiny scene that shows it.</td></tr>
+<tr><th>4 Contrast</th><td>It's like ___, but… Say how it differs from the nearest English idea.</td></tr>
+</table>
+<h3>The rules of the game</h3>
+<ul>
+<li>No German, no word-for-word translation, no cognates, nothing struck through.</li>
+<li>Your reader may ask one question per word. Make it count.</li>
+<li>Slip into German or use a banned word and your reader says BUZZ. The explainer taps it, and you carry on.</li>
+<li>Test yourself: can you say it in two clear sentences?</li>
+</ul>
+<details open><summary class="lab">Phrase bank</summary>
+<ul>
+<li>It's a kind of… that people use / do / have when…</li>
+<li>It's a place where… / a person who… / something you do when…</li>
+<li>There isn't one English word for it, but it means roughly…</li>
+<li>It's a bit like ___, only more / less…</li>
+<li>Picture this: …</li>
+</ul></details>
+</div>
+</section>
+
+<section id="run" class="hide">
+<div class="panel">
+<h2>20-minute run sheet (no writing)</h2>
+<table>
+<tr><th>0–3</th><td><b>Frame it.</b> "In the ZKA you are the bridge: you pass on what the reader needs, in your own words, in the right register." Put a term on the board, such as <em>Pfand</em>, and have one pupil explain it to you as a reader who knows no German.</td></tr>
+<tr><th>3–7</th><td><b>Strategies.</b> Gloss or explain, the four moves, the BUZZ rule.</td></tr>
+<tr><th>7–16</th><td><b>Game (4–5 cards).</b> Aim for four or five cards per pair, not the whole deck: with a 60-second limit and a short chat after each, no pair will get through more. Both sets are on by default, so alternate a word card with a Pick what matters card. Pairs on iPads in <i>Pairs</i> mode. The explainer holds the iPad and the partner is the reader on the card: stay in role, then say "I get it" once the explanation is clear. Roles alternate, and the cover card says whose turn it is. Sound is off by default; switch it on in set-up. The set "Pick what matters" is spoken selection practice: the explainer sees a German text and a reader's question and passes on only what was asked, with no opinions. For whole-class work, switch to Board mode: the word shows on the shared screen and you play the reader.</td></tr>
+<tr><th>16–18</th><td><b>Sort.</b> On the board, three columns: gloss, close word plus clause, full explanation. Pupils place the words they met. Use the "In a mediation text" note on each check screen.</td></tr>
+<tr><th>18–20</th><td><b>Exit.</b> Each pupil says aloud, in two sentences, how they would handle one term for a reader.</td></tr>
+</table>
+<h3>If you are the reader</h3>
+<ul>
+<li>Stay in role and guess in a way that pushes them towards function or an example.</li>
+<li>Once the explanation is clear enough, say so.</li>
+<li>Reward the clearest short explanation, not the fastest.</li>
+</ul>
+<h3>Debrief questions</h3>
+<ul>
+<li>Which words needed only a gloss, and which needed a full explanation?</li>
+<li>What did the reader card change about how you explained it?</li>
+<li><em>Rabenmutter</em> (stretch set): who is being judged by this word, and how should a mediator handle a loaded term?</li>
+</ul>
+<h3>No scoring</h3>
+<p>Nothing is scored. After each word the pair ticks which key ideas the explanation covered and, on the Pick what matters cards, which details it correctly left out. Use the ticks as feedback to talk through, not as marks. Clarity matters more than speed, and a hesitant but accurate explanation beats a fast one that misses nuance. BUZZ is only a signal that German or a banned word slipped out.</p>
+<h3>Before you use it</h3>
+<ul>
+<li>The words are my choice of culture-bound terms that could appear in a German text for a ZKA-style task, plus classics. The reader cards and register twists are there to practise audience and tone.</li>
+<li>The approach points come from the general overview of the task you pasted, not from DSP's marking grid.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<script>
+var WORDS=[
+{t:"text",c:"role",de:"Ehrenamt",gist:"Unpaid voluntary work for a club, charity or the community.",pts:["It is unpaid","It is voluntary, by choice","It is done for a community, club or charity"],ban:["honour","office","honorary"],how:"Explain: unpaid voluntary work for the community. 'Volunteering' is a workable gloss in many contexts."},
+{t:"text",c:"system",de:"Pfand",gist:"Money added to the price of a bottle or can, refunded when you return the empty one.",pts:["Extra money added to the price","On a bottle or can","You get it back when you return the empty"],ban:["pawn"],how:"Gloss plus clause: a deposit on bottles and cans. 'Deposit' is fine; a reader abroad still needs the 'you get it back' part."},
+{t:"text",c:"place",de:"Jugendherberge",gist:"A cheap, simple hostel, popular with school groups and young travellers (but open to all ages).",pts:["A place to stay overnight","Popular with school groups and young travellers, though open to all ages","Cheap and simple"],ban:["hotel"],how:"Gloss: youth hostel. It is not only for young people, so don't promise that."},
+{t:"text",c:"school programme",de:"Schülerpraktikum",gist:"A short work placement for pupils, usually one to two weeks.",pts:["A short work placement","For school pupils","Gives experience of a job"],ban:["intern","internship","practical"],how:"Gloss: work experience (placement). Add a clause if the reader may not know it."},
+{t:"text",c:"system",de:"Ausbildung",gist:"Vocational training combining work in a company with part-time school; trainees are paid.",pts:["Training for a skilled job","Mostly in a company, with part-time vocational school","Trainees earn a small wage"],ban:["education","apprentice"],how:"Explain: vocational training (an apprenticeship) that combines work in a company with part-time school. It is a common German route into skilled work, not the only one."},
+{t:"text",c:"institution",de:"Kita",gist:"A nursery or daycare centre for children below school age.",pts:["A place for small children","Before school age","They are looked after during the day"],ban:["kindergarten"],how:"Gloss: nursery or daycare centre. 'Kindergarten' is a trap: in English it usually means the first school year."},
+{t:"text",c:"organisation",de:"Verein",gist:"A formally organised club or association with members, often for sport or music but also for many other interests.",pts:["A club or association","People share an interest, such as sport, music or a cause","Formally organised, with members"],ban:["union"],how:"Gloss or short explain: a club or association with members and a formal structure. It is broader than a hobby club."},
+{t:"text",c:"place",de:"Kleingarten",gist:"A small rented garden plot with a shed, in a colony of plots, often at the edge of a city.",pts:["A small rented plot","With a shed or small hut","Many plots together, often at the edge of a city"],ban:["Schrebergarten"],how:"Gloss: allotment (British English). Add a clause if the reader may not know the word."},
+{t:"text",c:"school event",de:"Wandertag",gist:"A school day out, usually a walk or hike with the class.",pts:["A day with no normal lessons","The whole class goes with teachers","A walk, hike or trip"],ban:["wander","hiking"],how:"Explain: a day when the class goes on a hike or trip instead of lessons."},
+{t:"text",c:"food",de:"Pausenbrot",gist:"A sandwich or snack brought from home for the school break.",pts:["Food brought from home","Eaten during the school break","Usually a sandwich, often packed by parents"],ban:["break","bread"],how:"Explain: a packed sandwich or snack for the school break."},
+{t:"text",c:"tradition",de:"Schultüte",gist:"A large cardboard cone of sweets and presents given on the first day of school.",pts:["A big cardboard cone","Filled with sweets or gifts","Given on the first school day"],ban:["school","cone"],how:"Explain: a large cone of sweets and gifts given to children on their first day of school."},
+{t:"text",c:"calendar quirk",de:"Brückentag",gist:"A working day between a public holiday and the weekend that many people take off.",pts:["A single working day","Between a holiday and a weekend","People take it off to get a long weekend"],ban:["bridge","day"],how:"Explain: a working day between a holiday and a weekend that people take off for a long weekend."},
+{t:"text",c:"money",de:"Taschengeld",gist:"Regular money given to children by their parents to spend as they like.",pts:["Money given to a child","By parents, regularly","To spend as they like"],ban:["pocket","allowance"],how:"Gloss: pocket money."},
+{t:"text",c:"service",de:"Vollpension",gist:"A stay where all meals are included.",pts:["A stay in a hotel or hostel","All meals are included","Breakfast, lunch and dinner"],ban:["pension"],how:"Gloss: full board, or 'all meals included'. 'Pension' is a trap: in English it means retirement income."},
+{t:"text",c:"event",de:"Tag der offenen Tür",gist:"A day when a school or organisation lets visitors look around.",pts:["A special day","A school or organisation opens to visitors","People can look around and ask questions"],ban:["open","door"],how:"Gloss: open day."},
+{t:"select",c:"selection",q:"Your English friend asks: when can I go to the library, and what does a card cost?",de:"Die Stadtbibliothek hat ab Januar neue Öffnungszeiten: Montag bis Freitag von 10 bis 18 Uhr, samstags von 10 bis 14 Uhr. Der Ausweis kostet für Schüler 5 Euro im Jahr. Im Café im Erdgeschoss gibt es günstigen Kaffee. Sonntags bleibt die Bibliothek geschlossen.",gist:"It is open Monday to Friday from 10 to 6 and on Saturday from 10 to 2, and closed on Sundays. A pupil card costs 5 euros a year.",pts:["Monday to Friday, 10 am to 6 pm","Saturday 10 am to 2 pm, and closed on Sundays","A pupil card costs 5 euros a year"],omit:["The cheap café on the ground floor"],ban:[],how:"Pass on only what was asked. The café is true, but your friend didn't ask about it."},
+{t:"select",c:"selection",q:"Your English cousin, visiting your class for a week, asks: do I have to come in on Friday?",de:"Am Freitag fällt der Unterricht aus, weil die Lehrer an einer Fortbildung teilnehmen. Die Schüler müssen nicht in die Schule kommen. Wer möchte, kann in der Bibliothek lernen.",gist:"There are no lessons on Friday and pupils don't have to come in, but anyone who wants to can study in the library.",pts:["No lessons on Friday","You don't have to come to school","You can study in the library if you want"],omit:["The reason: the teachers' training course"],ban:[],how:"Answer the question first. The reason for the cancellation is not what your cousin asked."},
+{t:"select",c:"selection",q:"A British friend wants to know what the club is looking for and when training takes place.",de:"Unser Verein sucht neue Trainer für die Jugendmannschaften. Wir trainieren dienstags und donnerstags ab 17 Uhr. Erfahrung ist nicht nötig, aber Spaß an der Arbeit mit Kindern. Leider haben wir in den letzten Jahren zu wenige Freiwillige gefunden, was wirklich schade ist.",gist:"The club needs new youth coaches. Training is on Tuesdays and Thursdays from 5 pm. No experience is needed, just enjoyment of working with children.",pts:["The club needs new youth coaches","Training on Tuesdays and Thursdays from 5 pm","No experience needed, just enjoy working with children"],omit:["The writer's opinion that it is a pity so few volunteers came"],ban:[],how:"Mediation passes on information, not the writer's feelings. Note 'Verein': a club."},
+{t:"feel",c:"feeling",de:"Heimweh",gist:"Sadness from missing home.",pts:["A sad feeling","Missing your home or family","When you are away"],ban:["homesick","home-sick"],how:"Gloss: homesickness."},
+{t:"feel",c:"feeling",de:"Fernweh",gist:"A longing for faraway places; the opposite of homesickness.",pts:["A longing","For distant places","Wanting to travel or escape"],ban:["far","wanderlust"],how:"Explain: a longing for faraway places. 'Wanderlust' is close but not exact."},
+{t:"feel",c:"feeling",de:"Schadenfreude",gist:"Pleasure at someone else's misfortune.",pts:["A feeling of pleasure","From someone else's bad luck","Slightly guilty or mean"],ban:["Schaden","freude","joy"],how:"Borrowed into English, but a reader may not know it: keep it once and explain it."},
+{t:"feel",c:"feeling",de:"Weltschmerz",gist:"Weary sadness about the state of the world.",pts:["A sad or tired feeling","About how the world is","The gap between ideal and reality"],ban:["world","pain"],how:"Explain: a weary sadness about the state of the world."},
+{t:"feel",c:"feeling",de:"Fremdschämen",gist:"Embarrassment you feel on behalf of someone else.",pts:["Feeling embarrassed","For another person","Often when they don't feel it themselves"],ban:["shame","ashamed"],how:"Explain: second-hand embarrassment, feeling embarrassed for someone else."},
+{t:"feel",c:"feeling",de:"Torschlusspanik",gist:"Fear that time is running out to do important things in life.",pts:["Fear or anxiety","Time is running out","Opportunities closing, such as career or family"],ban:["gate","panic"],how:"Explain: anxiety that time is running out to do important things."},
+{t:"feel",c:"moment in time",de:"Feierabend",gist:"The end of the working day, when your free time begins.",pts:["End of the working day","Work is truly over","Free time starts"],ban:["evening","party"],how:"Explain: the end of the working day, when free time starts."},
+{t:"feel",c:"atmosphere",de:"Gemütlichkeit",gist:"A warm, cosy, unhurried feeling of belonging.",pts:["A warm and relaxed atmosphere","Comfort and belonging","Time with others, no stress"],ban:["cosy","cozy","comfortable"],how:"Explain: a warm, cosy, relaxed atmosphere."},
+{t:"stretch",c:"skill",de:"Fingerspitzengefühl",gist:"Tact and sensitivity; knowing exactly how to handle a delicate situation.",pts:["An instinct or skill","Knowing what to do or say","In delicate or tricky situations"],ban:["finger","tip","feeling"],how:"Explain: a sense of tact, knowing exactly what to say or do in a delicate situation."},
+{t:"stretch",c:"action",de:"Verschlimmbessern",gist:"Making something worse while trying to improve it.",pts:["Trying to fix something","Making it worse","Without meaning to"],ban:["worse","worsen","improve"],how:"Explain: trying to improve something and accidentally making it worse."},
+{t:"stretch",c:"situation",de:"Treppenwitz",gist:"The perfect comeback you think of too late, once the moment has passed.",pts:["A clever reply","You think of it too late","After the conversation is over"],ban:["stairs","staircase","joke"],how:"Explain: the perfect reply that only occurs to you after the moment has passed."},
+{t:"stretch",c:"inner voice",de:"der innere Schweinehund",gist:"The inner voice of laziness that stops you doing what you should.",pts:["An inner voice or force","Makes you lazy or avoid effort","Something you have to overcome"],ban:["pig","dog","lazy"],how:"Explain: the part of you that avoids effort and has to be overcome."},
+{t:"stretch",c:"insult, person",de:"Rabenmutter",gist:"A mother judged to be neglectful or selfish, often said of working mothers.",pts:["A mother","Judged as bad or neglectful","An insult aimed at mothers, often working ones"],ban:["raven","crow","bird"],how:"Explain, and handle with care: a loaded insult for a mother seen as neglecting her children. Report what the word means and who uses it, without endorsing the judgement behind it."}
+];
+var TIERS={text:"In a German text",select:"Pick what matters",feel:"Feelings and classics",stretch:"Stretch"};
+var READERS=[
+{n:"Sam's mum in Leeds",d:"Speaks no German and has never been to Germany. Wants the practical point, politely."},
+{n:"A 12-year-old penpal in Manchester",d:"Quick and curious, bored by long answers. Needs simple words."},
+{n:"A host-family dad in Cardiff",d:"Friendly, no German, asks sensible follow-up questions."},
+{n:"A neighbour in Sydney",d:"Has heard of Germany, never lived there. Likes a concrete example."},
+{n:"The editor of a school blog in Dublin",d:"Wants one clear sentence she can print."},
+{n:"A visiting teacher from Glasgow",d:"Knows schools but not the German system. Wants it compared with what she knows."},
+{n:"A university exchange officer in Bristol",d:"Formal, precise, wants no slang."},
+{n:"A cousin in Auckland",d:"Relaxed, informal, happy to ask 'so, like what?'"}
+];
+var TWISTS=["Max 12 words","Explain it to a ten-year-old","Formal register, as to a headteacher","Informal register, as to a friend","Exactly two sentences","Start with 'It's a kind of…'","Give one example from daily life","No adjectives"];
+var S={mode:"pairs",tiers:{text:true,select:true,feel:false,stretch:false},secs:60,nteams:2,readers:true,twists:true,sound:false,deck:[],i:0,scores:[0],turn:0,covered:true,left:60,run:false,buzz:0,anim:false,streak:[0],pw:[{swap:0,time:0,dbl:0}],dbl:false,tw:null,pe:null,msg:""};
+var timer=null,ac=null;
+var stage=document.getElementById("stage");
+
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function fmt(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+function pad(n){return String(n).padStart(2,"0");}
+function stop(){if(timer){clearInterval(timer);timer=null;}S.run=false;}
+function beep(){if(!S.sound)return;try{var C=window.AudioContext||window.webkitAudioContext;if(!ac)ac=new C();var o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=140;g.gain.value=.15;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.25);}catch(e){}}
+function ding(){if(!S.sound)return;try{var C=window.AudioContext||window.webkitAudioContext;if(!ac)ac=new C();[0,.1,.2].forEach(function(t,i){var o=ac.createOscillator(),g=ac.createGain();o.type="triangle";o.frequency.value=[523,659,784][i];g.gain.value=.15;o.connect(g);g.connect(ac.destination);o.start(ac.currentTime+t);o.stop(ac.currentTime+t+.15);});}catch(e){}}
+function letters(s,anim){
+  var out="",k=0;
+  for(var i=0;i<s.length;i++){
+    var ch=s.charAt(i);
+    if(ch===" "){out+=" ";}else{out+='<span style="animation-delay:'+(k*45)+'ms">'+esc(ch)+'</span>';k++;}
+  }
+  return '<div class="word'+(anim?' in':'')+'" aria-label="'+esc(s)+'">'+out+'</div>';
+}
+
+function setup(){document.body.classList.remove("playing");
+  stop();
+  var h='<div class="bento">';
+  h+='<div class="blk s3"><p class="lab">Mode</p><button class="g" data-mode="pairs" aria-pressed="'+(S.mode=="pairs")+'">Pairs on tablets</button><button class="g" data-mode="board" aria-pressed="'+(S.mode=="board")+'">Board + teacher</button>';
+  h+='</div>';
+  h+='<div class="blk s3"><p class="lab">Time per word</p>';
+  [45,60,90].forEach(function(s){h+='<button class="g" data-secs="'+s+'" aria-pressed="'+(S.secs==s)+'">'+s+'s</button>';});
+  h+='</div>';
+  h+='<div class="blk s6"><p class="lab">Word sets</p>';
+  for(var k in TIERS){h+='<button class="g" data-tier="'+k+'" aria-pressed="'+S.tiers[k]+'">'+TIERS[k]+'</button>';}
+  h+='</div>';
+  h+='<div class="blk s6"><details'+(S.xopen?' open':'')+' id="xd"><summary class="lab" style="cursor:pointer;margin:0">Extras: reader cards, twists, sound</summary><div style="margin-top:10px"><button class="g" data-x="readers" aria-pressed="'+S.readers+'">Reader cards</button><button class="g" data-x="twists" aria-pressed="'+S.twists+'">Register twists</button><button class="g" data-x="sound" aria-pressed="'+S.sound+'">Sound</button></div></details></div>';
+  h+='<div class="s6"><button class="b" id="go" style="width:100%;font-size:34px">Start the round</button></div></div>';
+  stage.innerHTML=h;
+  stage.querySelectorAll("[data-mode]").forEach(function(b){b.onclick=function(){S.mode=b.dataset.mode;setup();};});
+  stage.querySelectorAll("[data-tier]").forEach(function(b){b.onclick=function(){S.tiers[b.dataset.tier]=!S.tiers[b.dataset.tier];setup();};});
+  stage.querySelectorAll("[data-secs]").forEach(function(b){b.onclick=function(){S.secs=+b.dataset.secs;setup();};});
+  stage.querySelectorAll("[data-n]").forEach(function(b){b.onclick=function(){S.nteams=+b.dataset.n;setup();};});
+  stage.querySelectorAll("[data-x]").forEach(function(b){b.onclick=function(){S[b.dataset.x]=!S[b.dataset.x];S.xopen=true;setup();};});
+  document.getElementById("go").onclick=start;
+}
+
+function start(){
+  var pool=WORDS.filter(function(w){return S.tiers[w.t];});
+  if(!pool.length){S.tiers.text=true;pool=WORDS.filter(function(w){return w.t=="text";});}
+  S.deck=shuffle(pool);S.i=0;S.turn=0;
+  S.msg="";S.dbl=false;
+  
+  card();
+}
+
+function perks(i){var p=S.pw[i],s=S.streak[i];return '<div class="perks">Streak '+s+(p.swap||p.time||p.dbl?' · <span class="pk">swap '+p.swap+' · +15s '+p.time+' · x2 '+p.dbl+'</span>':'')+'</div>';}
+function tierStyle(w){var m={text:["#ffe14a","#38f0e0"],select:["#c9a9ff","#ffe14a"],feel:["#ff9fd0","#ffe14a"],stretch:["#38f0e0","#ff5fb0"]}[w.t];return "--card:"+m[0]+";--sh:"+m[1];}
+function scoreBar(){return "";}
+function scoreBarUnused(){
+  var h='<div class="bento">';
+  var span=S.scores.length==1?"s6":(S.scores.length==2?"s3":(S.scores.length==3?"s2":"s2 keep"));
+  S.scores.forEach(function(v,i){
+    var label=S.mode=="board"?"Team "+(i+1):"Pair score";
+    h+='<div class="blk sc '+span+(S.mode=="board"&&i==S.turn?' on':'')+'"><p class="lab" style="margin:0">'+label+'</p><b>'+v+'</b>'+perks(i)+'</div>';
+  });
+  return h+'</div>';
+}
+
+function card(){
+  document.body.classList.add("playing");stop();S.left=S.secs;S.covered=S.mode=="pairs";S.buzz=0;S.anim=true;
+  if(S.i>=S.deck.length){return end();}
+  S.pe=READERS[Math.floor(Math.random()*READERS.length)];
+  S.tw=(S.twists&&Math.random()<.35)?TWISTS[Math.floor(Math.random()*TWISTS.length)]:null;
+  var ban=S.msg?'<div class="banner">'+esc(S.msg)+'</div>':"";S.msg="";
+  stage.innerHTML='<div class="spec" id="spec" style="'+tierStyle(S.deck[S.i])+'"></div>';
+  face();
+}
+
+function micro(w){
+  return '<div class="micro"><span>Fig. '+pad(S.i+1)+' · Set: '+TIERS[w.t]+'</span><span>Limit '+S.secs+' s'+(w.q?'':' · Banned '+w.ban.length)+'</span></div>';
+}
+
+function face(){
+  var w=S.deck[S.i],f=document.getElementById("spec"),h="";
+  var head='<div class="folio"><span>Specimen '+pad(S.i+1)+' / '+pad(S.deck.length)+'</span><span class="sticker">'+TIERS[w.t]+'</span></div>';
+  if(S.covered){
+    var who=(S.i%2==0?"A":"B"),other=(who=="A"?"B":"A");
+    var rd=S.readers?'<div class="persona"><b>Partner '+other+', your reader is…</b>'+esc(S.pe.n)+'. '+esc(S.pe.d)+' Stay in role, then say you get it once the explanation is clear.</div>':"";
+    f.innerHTML=head+'<div class="cover">'+rd+'<p>Explainer: Partner '+who+'. Partner '+other+', eyes away.</p><button class="b" id="rev">Reveal the word</button></div>'+micro(w);
+    document.getElementById("rev").onclick=function(){S.covered=false;S.anim=true;face();};return;
+  }
+  var a=S.anim;S.anim=false;
+  h=head+(w.q?'<div class="srcde">'+esc(w.de)+'</div><div class="ask">'+esc(w.q)+'</div>':letters(w.de,a));
+  if(!w.q)h+='<div class="ban">'+w.ban.map(function(x){return '<span>'+esc(x)+'</span>';}).join("")+'</div>';
+  h+=(S.tw?'<div class="twist">Twist: '+esc(S.tw)+'</div>':"");
+  if(S.readers&&!w.q)h+='<div class="persona"><b>The reader is…</b>'+esc(S.pe.n)+'. '+esc(S.pe.d)+'</div>';
+  
+  h+='<div class="timer'+(S.left<=10?' low':'')+'" id="clock">'+fmt(Math.max(S.left,0))+'</div>';
+  h+='<p class="rules">'+(w.q?'Say it in English · Only what was asked · No opinions · No word-for-word translation':'No German · No direct translation · Nothing struck through')+' · Slip? Reader says BUZZ</p>';
+  h+='<div class="row center"><button class="b" id="tgl">'+(S.run?"Pause":(S.left<S.secs?"Resume":"Start timer"))+'</button><button class="buzz" id="bz">BUZZ</button></div>';
+  h+='<div class="row center"><button class="g" id="chk">Check it together</button><button class="g" id="p15">+15 s</button><button class="g" id="skip">Skip</button>'+(S.mode=="pairs"?'<button class="g" id="hide">Hide</button>':'')+'</div>';
+  var P={swap:0,time:0,dbl:0};
+  if(P.swap||P.time||P.dbl){h+='<div class="row center">'+(P.swap&&S.deck.length-S.i>1?'<button class="g pu" id="pswap">Swap word ('+P.swap+')</button>':'')+(P.time?'<button class="g pu" id="ptime">+15 s ('+P.time+')</button>':'')+(P.dbl&&!S.dbl?'<button class="g pu" id="pdbl">Double ('+P.dbl+')</button>':'')+'</div>';}
+  h+='<details><summary>Phrase bank</summary><ul><li>It\'s a kind of… that people use when…</li><li>It\'s a place where… / a person who… / something you do when…</li><li>There isn\'t one English word, but it means roughly…</li><li>It\'s a bit like ___, but…</li></ul></details>';
+  h+=micro(w);
+  f.innerHTML=h;
+  document.getElementById("tgl").onclick=function(){if(S.run){stop();}else{run();}face();};
+  document.getElementById("bz").onclick=function(){beep();f.classList.remove("shake");void f.offsetWidth;f.classList.add("shake");};
+  document.getElementById("chk").onclick=function(){stop();check();};
+  document.getElementById("skip").onclick=function(){stop();next(0);};
+  var hd=document.getElementById("hide");if(hd)hd.onclick=function(){stop();S.covered=true;face();};
+  var pk=S.mode=="board"?S.turn:0;
+  var p15=document.getElementById("p15");if(p15)p15.onclick=function(){S.left+=15;face();};
+  var ps=document.getElementById("pswap");if(ps)ps.onclick=function(){stop();var j=S.i+1+Math.floor(Math.random()*(S.deck.length-S.i-1));var t=S.deck[S.i];S.deck[S.i]=S.deck[j];S.deck[j]=t;S.pw[pk].swap--;card();};
+  var pt=document.getElementById("ptime");if(pt)pt.onclick=function(){S.left+=15;S.pw[pk].time--;face();};
+  var pd=document.getElementById("pdbl");if(pd)pd.onclick=function(){S.dbl=true;S.pw[pk].dbl--;face();};
+}
+
+function run(){
+  S.run=true;
+  timer=setInterval(function(){
+    S.left--;
+    var c=document.getElementById("clock");
+    if(c){c.textContent=fmt(Math.max(S.left,0));if(S.left<=10)c.className="timer low";}
+    if(S.left<=0){stop();check(true);}
+  },1000);
+}
+
+function check(timeUp){
+  var w=S.deck[S.i];
+  var h=scoreBar()+'<div class="bento">';
+  h+='<div class="spec s6" style="margin-bottom:8px;'+tierStyle(w)+'"><div class="folio"><span>Specimen '+pad(S.i+1)+' / '+pad(S.deck.length)+' · '+(timeUp?"Time's up":"Checking")+'</span><span class="sticker">'+TIERS[w.t]+'</span></div>'+(w.q?'<div class="ask" style="margin:14px">'+esc(w.q)+'</div>':letters(w.de,false).replace('class="word"','class="word" style="font-size:clamp(40px,9vw,76px);margin:14px 10px"'))+'</div>';
+  h+='<div class="blk s4"><p class="lab">'+(w.q?"Model answer":"Meaning")+'</p><p class="gist">'+esc(w.gist)+'</p></div>';
+  h+='<div class="blk s2"><p class="lab">Filed under</p><div class="hand">'+esc(w.c)+'</div></div>';
+  h+='<div class="blk s6"><p class="lab">In a mediation text</p><p class="how">'+esc(w.how)+'</p></div>';
+  h+='<div class="blk s6"><p class="lab">Passed on: tick what the explanation covered</p>';
+  w.pts.forEach(function(p,i){h+='<label class="note"><input type="checkbox" data-p="'+i+'"><span>'+esc(p)+'</span></label>';});
+  h+='</div>';
+  if(w.omit){h+='<div class="blk s6"><p class="lab">Correctly left out: tick what the explanation did not mention</p>'+w.omit.map(function(p){return '<label class="note"><input type="checkbox"><span>'+esc(p)+'</span></label>';}).join("")+'</div>';}
+  if(S.tw){h+='<div class="blk s6"><p class="lab">Twist: '+esc(S.tw)+'</p><label class="note" style="margin:0"><input type="checkbox" id="tw"><span>Pulled it off</span></label></div>';}
+  h+='<div class="blk s6"><p class="lab">Reader</p><label class="note" style="margin:0"><input type="checkbox" id="gs"><span>The reader would have understood</span></label></div>';
+  
+  
+  h+='<div class="s6"><button class="b" id="nx" style="width:100%;font-size:28px">Next word</button></div></div>';
+  stage.innerHTML=h;
+  function tot(){var n=stage.querySelectorAll("[data-p]:checked").length+(document.getElementById("gs").checked?1:0)+(document.getElementById("tw")&&document.getElementById("tw").checked?1:0);n=Math.max(0,n-S.buzz);return S.dbl?n*2:n;}
+  function upd(){}
+  stage.querySelectorAll("input").forEach(function(x){x.onchange=upd;});
+  document.getElementById("nx").onclick=function(){next();};
+}
+
+function next(n,clean){
+  var k=0;
+  if(clean){S.streak[k]++;if(S.streak[k]%2===1){var kinds=["swap","time","dbl"],nm={swap:"a word swap",time:"+15 seconds",dbl:"double points"};var g=kinds[Math.floor(Math.random()*3)];S.pw[k][g]++;S.msg=(S.mode=="board"?"Team "+(k+1)+": ":"")+"Streak of "+S.streak[k]+"! You earned "+nm[g];ding();}}else{S.streak[k]=0;}
+  S.dbl=false;if(n>=3&&!S.msg)ding();
+  S.i++;if(S.mode=="board")S.turn=(S.turn+1)%S.scores.length;
+  card();
+}
+
+function end(){
+  var h=scoreBar()+'<div class="bento">';
+  h+='<div class="blk s2"><p class="lab">Debrief 01</p><p style="margin:0">Which words needed only a gloss, and which needed a full explanation?</p></div>';
+  h+='<div class="blk s2"><p class="lab">Debrief 02</p><p style="margin:0">What did the reader card change about how you explained it?</p></div>';
+  h+='<div class="blk s2"><p class="lab">Debrief 03</p><p style="margin:0">Which move rescued you when your first attempt failed?</p></div>';
+  h+='<div class="blk s6"><p class="lab">Exit</p><p style="margin:0">Pick one term and say aloud, in two sentences, how you would handle it for a reader in the ZKA.</p></div>';
+  h+='<div class="s3"><button class="b" id="again" style="width:100%">Play again</button></div><div class="s3"><button class="b" id="back" style="width:100%;background:var(--panel);color:var(--paper)">Change set-up</button></div></div>';
+  stage.innerHTML=h;
+  document.getElementById("again").onclick=start;
+  document.getElementById("back").onclick=setup;
+}
+
+document.querySelectorAll("nav button").forEach(function(b){
+  b.onclick=function(){
+    document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b);});
+    ["play","strat","run"].forEach(function(id){document.getElementById(id).classList.toggle("hide",id!==b.dataset.t);});
+  };
+});
+setup();
+</script>
+</body>
+</html>
